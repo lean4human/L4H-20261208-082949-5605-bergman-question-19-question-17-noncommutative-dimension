@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-082949-5605-bergman-question-19-question-17-noncommutative-dimension",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $F$ be an algebraically closed field and let $R$ be a finite-dimensional nilpotent associative $F$-algebra. Let $W$ be an $F$-linear subspace of $R$ and let $n\\ge 1$ be an integer. Suppose that for every $w\\in W$ there exists $x\\in R$ with $w=x^n$. Must the inequality below always hold?\n$$\n\\dim_F R\\ge n\\,\\dim_F W\n$$",
+          "title": "Bergman’s Question 19 (Question 17 branch) on subspaces of powers without commutativity",
+          "value": "The bound asks how large a linear subspace contained in the set of powers can be in an associative nilpotent algebra. Its commutative specialization is Question 17."
+        },
+        "zh": {
+          "statement": "设 $F$ 是代数闭域，$R$ 是有限维幂零结合 $F$-代数，$W$ 是 $R$ 的 $F$-线性子空间。设 $n\\ge 1$ 是整数。假设对每个 $w\\in W$，都存在 $x\\in R$ 使 $w=x^n$。下列不等式是否总成立？\n$$\n\\dim_F R\\ge n\\,\\dim_F W\n$$",
+          "title": "Bergman 第 19 问（第 17 问分支）去掉交换性后由同次幂组成的子空间维数界",
+          "value": "这个维数界刻画结合幂零代数中由同次幂组成的线性子空间可以有多大。加上交换性便得到原第 17 问。"
+        }
+      },
+      "source": {
+        "authors": [
+          "George M. Bergman"
+        ],
+        "locator": "arXiv:1206.0326v2, §4, Question 19, p. 8, dropping commutativity from Question 17 on p. 7. Conventions 2 on p. 2 give the algebra and dimension conventions.",
+        "path": "README.md",
+        "prior_credit": "Bergman poses the commutativity extension in Question 19 and proves the bound in the nonunital one-variable truncated polynomial algebra just after Question 17. N. H. Eggert proposed the motivating dimension conjecture for commutative algebras in positive characteristic.",
+        "revision": "ea62496e409c408800274624349c223f16a24c6c",
+        "sha256": "f77d72e74b16c7722dd9f832ac5570e8651ccd072274224f2a526b8645405472"
+      },
+      "state": "preparing",
+      "target_digest": "b52436529fe13a5adcce3e9490442dcbfb23291b22ec90ae85f2b0d6358aca77"
+    }
+  }
 }
