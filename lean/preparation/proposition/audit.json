@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero algebra is allowed. A nonzero nilpotent algebra cannot have a multiplicative identity.",
+      "clause": "field-and-algebra",
+      "conclusion": "Both dimensions are measured over this universally quantified field.",
+      "definitions": "The ring class supplies associative distributive multiplication. The module and both scalar compatibility classes express F-bilinearity.",
+      "dependencies": "Question 17 and Conventions 2 specify the domain. Question 19 first paragraph drops the commutativity requirement.",
+      "hypotheses": "The field is algebraically closed, of arbitrary characteristic. The algebra is finite-dimensional and multiplication can be noncommutative.",
+      "nonvacuity": "The strictly upper triangular three-by-three matrices give a noncommutative nilpotent F-algebra over any algebraically closed field.",
+      "quantifiers": "The scalar field and algebra carrier are universally quantified in independent universes.",
+      "scope_and_credit": "George M. Bergman asks for this extension of Question 17. Associativity and algebraic closedness remain in force for the selected branch.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero represents length one and forces the algebra to be zero. All positive lengths occur.",
+      "clause": "common-nilpotence",
+      "conclusion": "The dimension bound is conditional on this algebra-wide nilpotence hypothesis.",
+      "definitions": "The recursion starts with one factor and prepends one factor on every successor. Associativity removes any dependence on parentheses.",
+      "dependencies": "The paper defines nilpotence on page 1. Conventions 2 distinguish the span of mixed products from the set of powers.",
+      "hypotheses": "All mixed products of length k+1 vanish. Equivalently their F-linear span vanishes.",
+      "nonvacuity": "In strictly upper triangular three-by-three matrices all triple products vanish and a product of two factors can be nonzero.",
+      "quantifiers": "A single length is chosen for the algebra before quantifying over all tuples of factors at that length.",
+      "scope_and_credit": "The common nilpotence condition from Bergman’s Question 17 carries over to ordered products for the Question 19 branch.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero subspace is allowed and the least exponent is one.",
+      "clause": "subspace-and-exponent",
+      "conclusion": "The dimension of the same W is multiplied by the selected n.",
+      "definitions": "A submodule represents an F-linear subspace. The exponent ranges over positive naturals, which are the positive integers.",
+      "dependencies": "Question 17 explicitly states the subspace and exponent conditions. Conventions 2 make these subspaces F-linear.",
+      "hypotheses": "Only F-linear subspace structure is required of W. The exponent is independent of the characteristic.",
+      "nonvacuity": "At exponent two, the line spanned by E13 in the strictly upper triangular three-by-three matrices consists of squares.",
+      "quantifiers": "The assertion ranges over every subspace and every positive integer exponent in each eligible algebra.",
+      "scope_and_credit": "Question 17 chooses a subspace in the image of the power map. Question 16 chooses a subspace in its domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero has zero as a root and every element is its own first root.",
+      "clause": "pointwise-roots",
+      "conclusion": "The inequality bounds the dimension of the entire subspace of actual powers.",
+      "definitions": "The product of constant factors is a power, with (n−1)+1=n for positive n. The symmetric orientation of equality preserves the condition.",
+      "dependencies": "Question 17 gives the elementwise condition. Conventions 2 distinguish the set of individual powers from the span of products.",
+      "hypotheses": "Each element of W belongs to the set of actual powers. The roots need not lie in any linear subspace of prescribed dimension.",
+      "nonvacuity": "For every scalar a, the square of E12+aE23 is aE13 for the upper triangular matrix model.",
+      "quantifiers": "Each element w of W has an individual witness x in the full algebra R.",
+      "scope_and_credit": "The field extension discussed in Question 19 paragraph two replaces pointwise roots by a condition on each one-dimensional subspace. Algebraic closedness makes them equivalent by rescaling.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For W zero the lower bound is zero. For n one it is the usual subspace dimension inequality.",
+      "clause": "dimension-bound",
+      "conclusion": "The ambient dimension must be at least n times the subspace dimension. The target expresses the affirmative answer.",
+      "definitions": "Module.finrank gives vector-space dimension over F for the algebra and its submodule. Finite-dimensionality of the algebra yields finite-dimensionality of W.",
+      "dependencies": "The inequality is that of Question 17, with dimensions interpreted as in Conventions 2 and commutativity dropped as in Question 19.",
+      "hypotheses": "The algebra, field, subspace, exponent and roots are precisely those introduced in the preceding clauses.",
+      "nonvacuity": "For the nonunital ideal (x) in F[x]/(x³), the square line has dimension one and the ambient algebra dimension two. Algebraic closedness gives roots for every scalar multiple of x².",
+      "quantifiers": "The inequality holds under the full universally quantified hypotheses of the target.",
+      "scope_and_credit": "The paragraph after Question 17 proves the bound for the one-variable truncated polynomial model. The registered proposition is the full associative branch.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "166ca744de03218e2d2c0f2d15450fd3c9cd73865d73039c22ac06f88e940345",
+  "repository": "lean4human/L4H-20261208-082949-5605-bergman-question-19-question-17-noncommutative-dimension",
+  "reviewer_operation": "site-review-icFAdiHF2C7WesdAKebYHPWh3jKjX9TyauKNAKmtbT0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first paragraph of Question 19 drops commutativity from Question 17. The field branch in its second paragraph is a separate generalization. The source clauses account for the base field, associative bilinear algebra, global nilpotence, the subspace and positive exponent, every root witness, and the dimension inequality. The frozen manuscript, both publication languages and official Lean target at the published source commit preserve these conditions. The exact target independently elaborates. The one-variable argument in the paper has restricted scope, and the pinned related TrureTuring results address other assertions.",
+  "source_digest": "f77d72e74b16c7722dd9f832ac5570e8651ccd072274224f2a526b8645405472",
+  "target_id": "proposition"
+}
