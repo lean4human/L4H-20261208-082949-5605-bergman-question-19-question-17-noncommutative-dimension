@@ -24,6 +24,30 @@
           "value": "这个维数界刻画结合幂零代数中由同次幂组成的线性子空间可以有多大。加上交换性便得到原第 17 问。"
         }
       },
+      "review": {
+        "boundary_cases": "All positive exponents and nilpotence lengths are represented. The zero algebra and subspace are allowed. Exponent one reduces to ordinary subspace dimension monotonicity, and zero has a root for each positive exponent.",
+        "correspondence": {
+          "conclusion": "The F-dimension of R is at least n times the F-dimension of W.",
+          "correspondence": "The target quantifies the same algebraic structures and gives the affirmative inequality in the same direction. The indexing of positive products and the orientation of the root equality preserve the original conditions.",
+          "definitions": "NonUnitalRing and the two compatibility classes supply associative F-bilinear multiplication. The recursive product at index k multiplies k+1 factors.",
+          "hypotheses": "An algebraically closed field, a finite-dimensional associative algebra with one common positive nilpotence length, an F-linear subspace W and a positive integer n such that every w in W has an n-th root in R.",
+          "reviewer": "site-review-icFAdiHF2C7WesdAKebYHPWh3jKjX9TyauKNAKmtbT0",
+          "scope": "This is the noncommutative extension of Question 17 over algebraically closed fields. The surrounding Question 19 branches use other conclusions or field conditions.",
+          "source_statement": "George M. Bergman, Thoughts on Eggert’s Conjecture, arXiv:1206.0326v2, section 4, Question 19 first paragraph, page 8, applied to Question 17, page 7. See Conventions 2, page 2, and the definition of nilpotence on page 1. https://arxiv.org/html/1206.0326v2#Thmtheorem19"
+        },
+        "dependencies": "The target elaborates with the pinned Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. The product recursion and implication to the frozen commutative Question 17 were independently checked in Lean.",
+        "domains": "Two independent universes are used for the field and algebra. The field may have any characteristic and the algebra may lack a unit.",
+        "evidence": {
+          "audit_sha256": "1b175e1d9da16d7b0cf5c36f5bd01885465f0da24991e75803e952a66f44848e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "166ca744de03218e2d2c0f2d15450fd3c9cd73865d73039c22ac06f88e940345"
+        },
+        "nonvacuity": "Strictly upper triangular three-by-three matrices supply a genuinely noncommutative example at exponent two with the nonzero square line F E13.",
+        "preparer": "site-publication-ea62496e409c408800274624349c223f16a24c6c",
+        "reviewer": "site-review-icFAdiHF2C7WesdAKebYHPWh3jKjX9TyauKNAKmtbT0",
+        "source_sha256": "f77d72e74b16c7722dd9f832ac5570e8651ccd072274224f2a526b8645405472",
+        "target_digest": "b52436529fe13a5adcce3e9490442dcbfb23291b22ec90ae85f2b0d6358aca77"
+      },
       "source": {
         "authors": [
           "George M. Bergman"
@@ -34,7 +58,7 @@
         "revision": "ea62496e409c408800274624349c223f16a24c6c",
         "sha256": "f77d72e74b16c7722dd9f832ac5570e8651ccd072274224f2a526b8645405472"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b52436529fe13a5adcce3e9490442dcbfb23291b22ec90ae85f2b0d6358aca77"
     }
   }
